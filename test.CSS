@@ -1,0 +1,49 @@
+ 
+
+
+body{
+
+  background-color: #0b111e;
+}
+#GTASanAndreas{font-size: 5px;
+color: white;
+
+}
+#games-row {
+  display: flex;
+  gap: 20px;}
+  p{font-size: xx-large;
+ color:blueviolet;}
+ #xxx{
+
+height: 400px
+
+}
+
+
+
+a{
+
+color:blueviolet;
+text-decoration: none;
+font-weight:600;
+letter-spacing:1px;
+}
+ 
+ 
+p{
+font-size: 14px;
+color:blueviolet;
+  font-weight:600;
+  letter-spacing: 1px;
+
+}
+
+
+img {
+  transition: transform 0.2s;
+}
+
+img:hover {
+  transform: scale(1.08);
+}
